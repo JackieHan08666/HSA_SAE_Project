@@ -1,0 +1,46 @@
+# --- Python 标准忽略 ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- 你的项目特定忽略 (基于 ls 输出) ---
+# 忽略模型检查点目录（通常很大）
+checkpoints/
+test_ckpt/
+
+# # 忽略具体的输出/嵌入目录
+# data_cache/
+# mscoco_blip_dense/
+# # 忽略实验结果文件（如果是自动生成的，建议忽略；如果想保留实验记录，可以删除这一行）
+# grid_search_results.csv
+# experiments/
+
+# --- 通用机器学习忽略项 ---
+# 忽略常见的模型权重后缀（防止误传大文件）
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+
+
+# 忽略数据集目录 (假设未来可能有)
+data/
+datasets/
+
+# 忽略 Jupyter Notebook 的检查点
+.ipynb_checkpoints
+
+# --- 环境与 IDE 设置 ---
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE 配置 (VS Code, JetBrains 等)
+.vscode/
+.idea/
+*.swp
+
+jdk-11/
